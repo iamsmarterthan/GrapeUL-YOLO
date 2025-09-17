@@ -1,0 +1,14 @@
+path: datasets
+train:
+  - train/images
+
+val:
+  - train/images
+
+test:
+  - test/images
+
+# Classes
+names:
+  0: raw
+  1: ripe
